@@ -1,0 +1,22 @@
+{
+  "name": "naver-smtp-test",
+  "version": "1.0.0",
+  "description": "네이버 SMTP 메일 발송 테스트 모듈",
+  "main": "mail-test.js",
+  "type": "module",
+  "scripts": {
+    "test": "node mail-test.js"
+  },
+  "keywords": [
+    "naver",
+    "smtp",
+    "email",
+    "test"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "nodemailer": "^6.9.8",
+    "dotenv": "^16.3.1"
+  }
+}

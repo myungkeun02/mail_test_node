@@ -1,0 +1,19 @@
+# 환경 변수 파일
+.env
+
+# Node modules
+node_modules/
+
+# 로그 파일
+*.log
+
+# OS 파일
+.DS_Store
+Thumbs.db
+
+# IDE 설정
+.vscode/
+.idea/
+*.swp
+*.swo
+
